@@ -1,5 +1,5 @@
 # DIALPLAN
-## App Pesonalizzara
+## App Pesonalizzata
 
 NoOP(${LOOKUPPHONEBOOK('${CALLERID(num)}','office,home,mobile,phone','phonebook_id')})
 
